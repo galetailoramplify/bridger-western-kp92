@@ -1,4 +1,4 @@
-#  
+#  bridger western new Script offers the most advanced bridger western Script, with undetectable and one-hit kill. Perfect for dominating any match.
 
 
 
